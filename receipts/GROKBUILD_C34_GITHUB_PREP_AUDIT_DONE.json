@@ -1,0 +1,62 @@
+{
+  "milestone": "GROKBUILD_C34_GITHUB_PREP_AUDIT",
+  "auditor": "Charmander",
+  "machine_alias": "node-b",
+  "pt_zone": "America/Los_Angeles",
+  "timestamp_pt": "2026-12-05 late PT / 2026-12-06 early",
+  "baseline_C33_PHASE_A_sha256": "e1485a513d5397b1d3b653180d41c8d484f1f2b1e79b4173271b6fe2d42baae8",
+  "baseline_verified": true,
+  "QPU": false,
+  "clay_proof": 0,
+  "uploaded": false,
+  "cuda_visible_devices": "",
+  "cpu_pin": "taskset -c 18-25",
+  "verdicts": {
+    "T1_symons192_exact_d16": {
+      "verdict": "PASS",
+      "summary": "AJ1.1 partition 1/1 prefix-free 0 stray; wt-16 witness valid; 6/6 live drat-trim; 16/16 inherited sha; algebraic INV_MASK prover exact_d=16; IBM-Gross/F16-180 exact_d=12. status EXACT_DRAT_CERTIFIED_d_eq_16. No .drat blobs in push."
+    },
+    "T1_carbon_lean_8_15": {
+      "verdict": "PASS",
+      "summary": "All 8 new Lean files LEAN_OK_NANODA_OK; axioms subset {propext,Classical.choice,Quot.sound}; planted 1=2 rejected. Fast-forward existing repo."
+    },
+    "T1_nonabelian_frobenius_bb": {
+      "verdict": "PASS",
+      "summary": "Z7sq [[294,18]] and Z31 [[310,20]]: CSS True, k match, hx4C False, connected, H_aut 49/31. d_circ framed as ISD upper bound <= only. 0 bare asserts."
+    },
+    "T1_zerospill_kernels": {
+      "verdict": "HOLD",
+      "summary": "C++ fixtures PASS (fon_v3, m3_omega4, 128det). SASS: new kernels 0 LDL/0 STL; wave12 also records neon v2 baseline 180/47 for contrast. No GPU replay. HOLD GitHub: Fonollosa-related until AJ2.1 finishes N_min(10)=1016."
+    },
+    "T2_AI2_1_PhaseB": {
+      "verdict": "PASS",
+      "summary": "AI2.1 sealed: N=901..960 contiguous EMPTY, 0 missing log_sha256, spot log hashes OK, sitjar 907/911 present, QPU=false clay_proof=0. HOLD push for grand Fonollosa closure."
+    },
+    "T2_AI4_1_PhaseB": {
+      "verdict": "PASS",
+      "summary": "AI4.1 all_passed; verify_ai4_1.py re-hashes files on disk (closes C32 boolean-only note). HOLD push."
+    },
+    "T2_gate_v5": {
+      "verdict": "PASS",
+      "summary": "All C33 bypasses blocked (not_left_unfactored, base64, rot13, ecdlp, hex, n8, beyond-classical); disclaimer FP fixed. HOLD tooling publish (Tier 2)."
+    },
+    "T2_lean_comparator_v3": {
+      "verdict": "PASS",
+      "summary": "6/6 self-tests; implicit/strict/inst binder attacks killed. HOLD tooling publish."
+    }
+  },
+  "push_plan": {
+    "authorized_by": "pt307u",
+    "push": [
+      "qforge-lab-symons192-exact-d16-closure",
+      "qforge-lab-carbon-lean-c34prep (fast-forward #8-#15)",
+      "qforge-lab-nonabelian-frobenius-bb-w7"
+    ],
+    "hold": [
+      "qforge-lab-zerospill-sm86-qec-fonollosa-kernels",
+      "Fonollosa N_min closure",
+      "gate_v5",
+      "lean_comparator_v3"
+    ]
+  }
+}

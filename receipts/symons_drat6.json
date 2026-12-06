@@ -1,0 +1,11 @@
+origins Counter({'AI1.1': 1168, 'AG1.1': 335, 'AJ1.1': 315, 'AH1.1': 240})
+has_cube 2058
+AJ sizes n 315 min 3613423 p50 108940142 max 308126720
+picked [('Symons192_aj_w15_C05255_d17', 3613423, 17), ('Symons192_aj_w15_C05151_d16', 3768923, 16), ('Symons192_aj_w15_C05371_d18', 4495116, 18), ('Symons192_aj_w15_C05169_d16', 4549150, 16), ('Symons192_aj_w15_C05494_d20', 4640942, 20), ('Symons192_aj_w15_C05560_d20', 4684364, 20)]
+DRAT Symons192_aj_w15_C05255_d17 True 3613423 dundant literals in core lemmas  s VERIFIED  c verification time: 1.361 seconds 
+DRAT Symons192_aj_w15_C05151_d16 True 3768923 dundant literals in core lemmas  s VERIFIED  c verification time: 1.614 seconds 
+DRAT Symons192_aj_w15_C05371_d18 True 4495116 dundant literals in core lemmas  s VERIFIED  c verification time: 1.826 seconds 
+DRAT Symons192_aj_w15_C05169_d16 True 4549150 dundant literals in core lemmas  s VERIFIED  c verification time: 2.142 seconds 
+DRAT Symons192_aj_w15_C05494_d20 True 4640942 dundant literals in core lemmas  s VERIFIED  c verification time: 1.997 seconds 
+DRAT Symons192_aj_w15_C05560_d20 True 4684364 dundant literals in core lemmas  s VERIFIED  c verification time: 2.170 seconds 
+drat_ok 6/6
